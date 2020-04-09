@@ -16,18 +16,8 @@ C:\Users\UdayKiranReddy\AppData\Local\Yarn\Data\global\node_modules\.bin
 
 sample html:
 ------------
-<!DOCTYPE html>
-<html>
-<head>
-  <meta charset="UTF-8">
-  <title>Indecision App</title>
-</head>
+Learning_React/project_1/public/index.html
 
-<body>
- This is my HTML file.
-</body>
-</html>
-----------
 
 to create a live server for testing:
 -----
@@ -68,5 +58,5 @@ on other machine, just copying package.json to prokect foler and run below comma
 yarn install
 
 
-
+Learning_React/project_1/public/index_2.html
 
